@@ -2,7 +2,7 @@ This page is mostly inspired from https://chromium.googlesource.com/chromium/src
 
 Code Styling (my taste) :
 
-Copy the following content in a file (choose a name) that you can put inside `.config/QtProject/qtcreator/styles` : 
+Copy the following content in a file (choose a name) and put it inside `.config/QtProject/qtcreator/styles` : 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
