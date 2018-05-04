@@ -4,7 +4,8 @@ Code Styling (my taste) :
 
 Copy the following content in a file (choose a name) that you can put inside `.config/QtProject/qtcreator/styles` : 
 
-`<?xml version="1.0" encoding="UTF-8"?>
+```javascript
+<?xml version="1.0" encoding="UTF-8"?>
 <style-scheme version="1.0" name="Alexis">
 <style name="Text" foreground="#e6e5e2" background="#1e201a"/>`
   `<style name="Link" foreground="#66d9ef"/>`
