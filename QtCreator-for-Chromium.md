@@ -71,7 +71,7 @@ Copy the following content in a file (choose a name) and put it inside `.config/
   <style name="Declaration" bold="true"/>
   <style name="FunctionDefinition"/>
   <style name="OutputArgument" italic="true"/>
-</style-scheme>
+</style-scheme>`
 
 Then in Tools - Options - Text Editor - Font & Colors you can select it in the dropdown menu.
 
