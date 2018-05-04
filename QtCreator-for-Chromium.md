@@ -1,4 +1,6 @@
-This page is mostly inspired from https://chromium.googlesource.com/chromium/src/+/master/docs/qtcreator.md
+All the instructions are located here : 
+
+https://chromium.googlesource.com/chromium/src/+/master/docs/qtcreator.md
 
 ### Code Styling (my taste) :
 
