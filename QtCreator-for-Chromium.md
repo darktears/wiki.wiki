@@ -1,6 +1,6 @@
 This page is mostly inspired from https://chromium.googlesource.com/chromium/src/+/master/docs/qtcreator.md
 
-Code Styling (my taste) :
+### Code Styling (my taste) :
 
 Copy the following content in a file (choose a name) and put it inside `.config/QtProject/qtcreator/styles` : 
 
@@ -71,3 +71,8 @@ Copy the following content in a file (choose a name) and put it inside `.config/
   <style name="OutputArgument" italic="true"/>
 </style-scheme>
 
+Then in Tools - Options - Text Editor - Font & Colors you can select it in the dropdown menu.
+
+### Build and clean steps :
+
+You can add a custom build steps (e.g. ninja and -j110 -C out/Debug chrome) and add env variables (PATH and ICECC_VERSION) so you can use icecream just fine.
