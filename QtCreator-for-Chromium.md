@@ -4,7 +4,7 @@ https://chromium.googlesource.com/chromium/src/+/master/docs/qtcreator.md
 
 ### Code Styling (my taste) :
 
-Copy the following content in a file (choose a name) and put it inside `.config/QtProject/qtcreator/styles` : 
+Copy the following content in a file (choose a name) and put it inside this directory `.config/QtProject/qtcreator/styles` (you may need to create the directory) : 
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
